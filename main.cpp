@@ -278,7 +278,7 @@ int main()
                 }
             }
         }
-        else if (ch == 10)
+        else if (ch == 11)
         {
             break;
         }
